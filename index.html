@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Jack vs Kaell</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="menu" class="tela">
+  <h1>Jack vs Kaell</h1>
+  <div class="colunas">
+    <fieldset><legend>Jogador 1</legend>
+      <label>Lutador <select id="lutador1"><option value="jack">Jack</option><option value="kaell">Kaell</option></select></label>
+      <label>Controle <select id="fonte1" class="fonte"></select></label>
+    </fieldset>
+    <fieldset><legend>Oponente</legend>
+      <label id="campo-lutador2">Lutador <select id="lutador2"><option value="kaell">Kaell</option><option value="jack">Jack</option></select></label>
+      <label>Quem joga <select id="modo"><option value="bot">Bot</option><option value="local">2º jogador</option><option value="wifi">Wi-Fi local</option></select></label>
+      <label id="campo-servidor" hidden>Servidor <input id="servidor" inputmode="url" placeholder="192.168.0.10:8080"></label>
+      <label id="campo-nivel">Nível <select id="nivel"></select></label>
+      <label id="campo-fonte2" hidden>Controle <select id="fonte2" class="fonte"></select></label>
+    </fieldset>
+  </div>
+  <p id="aviso" role="alert"></p>
+  <button id="jogar">Jogar</button>
+  <button id="cancelar" hidden>Cancelar espera</button>
+</main>
+
+<section id="jogo" class="tela" hidden>
+  <div id="hud"></div>
+  <svg id="palco" viewBox="0 0 320 180"></svg>
+  <button id="sair" aria-label="Voltar ao menu">✕</button>
+  <div id="fim" hidden>
+    <h2 id="resultado"></h2>
+    <button id="revanche">Revanche</button>
+    <button id="voltar">Menu</button>
+  </div>
+</section>
+
+<div id="gire">Gire o celular para o modo paisagem</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

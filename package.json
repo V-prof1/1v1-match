@@ -1,0 +1,16 @@
+{
+  "name": "jack-vs-kaell",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "server": "node server.js",
+    "build": "rm -rf www && mkdir www && cp -r index.html style.css js jack.svg kaell.svg www/"
+  },
+  "dependencies": {
+    "@capacitor/android": "9.2.1",
+    "@capacitor/core": "9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.1"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "appId": "com.jackvskaell.jogo",
+  "appName": "Jack vs Kaell",
+  "webDir": "www",
+  "server": { "androidScheme": "http", "cleartext": true }
+}
